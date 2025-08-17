@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NRB Enterprise - AI Automation Solutions</title>
+    <meta name="description" content="Transform your business with 10 cutting-edge AI automation products. Based in Dubai, serving hospitality, medical, real estate, wellness, professional services, and home services.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.05); }
+        .language-selector { position: relative; }
+        .language-dropdown { display: none; position: absolute; top: 100%; right: 0; background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); z-index: 50; min-width: 160px; }
+        .language-selector:hover .language-dropdown { display: block; }
+        .ai-product-card {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        .ai-product-card:hover {
+            border-color: #667eea;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .ai-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center mr-3">
+                        <span class="text-white font-bold text-lg">N</span>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gray-800">NRB Enterprise</h1>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-purple-600 transition">Home</a>
+                    <a href="#services" class="text-gray-700 hover:text-purple-600 transition">AI Products</a>
+                    <a href="#industries" class="text-gray-700 hover:text-purple-600 transition">Industries</a>
+                    <a href="#about" class="text-gray-700 hover:text-purple-600 transition">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-purple-600 transition">Contact</a>
+                    
+                    <!-- Language Selector -->
+                    <div class="language-selector">
+                        <button class="flex items-center space-x-2 text-gray-700 hover:text-purple-600 transition">
+                            <span class="current-lang">🇺🇸 EN</span>
+                            <i class="fas fa-chevron-down text-xs"></i>
+                        </button>
+                        <div class="language-dropdown">
+                            <a href="#" onclick="changeLanguage('en')" class="flex items-center space-x-2 px-4 py-2 hover:bg-gray-100">
+                                <span>🇺🇸</span><span>English</span>
+                            </a>
+                            <a href="#" onclick="changeLanguage('de')" class="flex items-center space-x-2 px-4 py-2 hover:bg-gray-100">
+                                <span>🇩🇪</span><span>Deutsch</span>
+                            </a>
+                            <a href="#" onclick="changeLanguage('es')" class="flex items-center space-x-2 px-4 py-2 hover:bg-gray-100">
+                                <span>🇪🇸</span><span>Español</span>
+                            </a>
+                            <a href="#" onclick="changeLanguage('fr')" class="flex items-center space-x-2 px-4 py-2 hover:bg-gray-100">
+                                <span>🇫🇷</span><span>Français</span>
+                            </a>
+                            <a href="#" onclick="changeLanguage('it')" class="flex items-center space-x-2 px-4 py-2 hover:bg-gray-100">
+                                <span>🇮🇹</span><span>Italiano</span>
+                            </a>
+                            <a href="#" onclick="changeLanguage('pt')" class="flex items-center space-x-2 px-4 py-2 hover:bg-gray-100">
+                                <span>🇵🇹</span><span>Português</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <button onclick="window.location.href='#pricing'" class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-bold mb-6">
+                Transform Your Business with AI Automation
+            </h1>
+            <p class="text-xl mb-8 max-w-3xl mx-auto">
+                Unlock efficiency, reduce costs, and accelerate growth with our 10 cutting-edge AI automation products designed for modern enterprises.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                <button onclick="window.location.href='#services'" class="bg-white text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition hover-scale">
+                    Explore AI Products
+                </button>
+                <button onclick="openDemo()" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-purple-600 transition hover-scale">
+                    Watch Demo
+                </button>
+            </div>
+            
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+                <div class="text-center">
+                    <div class="text-3xl font-bold">10</div>
+                    <div class="text-purple-200">AI Products</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold">500+</div>
+                    <div class="text-purple-200">Happy Clients</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold">85%</div>
+                    <div class="text-purple-200">Efficiency Boost</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold">99.9%</div>
+                    <div class="text-purple-200">Uptime</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Products Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our 10 AI Automation Products</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive AI-powered solutions to revolutionize every aspect of your business operations
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+                <!-- AI Bookings -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fas fa-phone-volume text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI Bookings</h3>
+                    <p class="text-sm text-gray-600 mb-4">Voice-powered booking agent that handles appointments 24/7 with natural conversation</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Voice Recognition</li>
+                        <li>• Natural Language</li>
+                        <li>• 24/7 Availability</li>
+                        <li>• Calendar Integration</li>
+                    </ul>
+                    <button onclick="learnMore('ai-bookings')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+
+                <!-- AI Service -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fas fa-robot text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI Service</h3>
+                    <p class="text-sm text-gray-600 mb-4">Intelligent chatbots that provide instant customer support across all channels</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Multi-Channel Support</li>
+                        <li>• Instant Responses</li>
+                        <li>• Smart Escalation</li>
+                        <li>• Knowledge Base</li>
+                    </ul>
+                    <button onclick="learnMore('ai-service')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+
+                <!-- AI Assistant -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fas fa-user-robot text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI Assistant</h3>
+                    <p class="text-sm text-gray-600 mb-4">Personal AI assistant that manages tasks, schedules, and business workflows</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Task Management</li>
+                        <li>• Smart Scheduling</li>
+                        <li>• Workflow Automation</li>
+                        <li>• Priority Intelligence</li>
+                    </ul>
+                    <button onclick="learnMore('ai-assistant')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+
+                <!-- AI Research -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fas fa-search text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI Research</h3>
+                    <p class="text-sm text-gray-600 mb-4">Automated research assistant that gathers, analyzes, and summarizes information</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Data Collection</li>
+                        <li>• Market Analysis</li>
+                        <li>• Competitor Research</li>
+                        <li>• Report Generation</li>
+                    </ul>
+                    <button onclick="learnMore('ai-research')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+
+                <!-- AI Leads -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fas fa-magnet text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI Leads</h3>
+                    <p class="text-sm text-gray-600 mb-4">Smart lead generation and qualification system that finds your ideal customers</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Lead Generation</li>
+                        <li>• Smart Qualification</li>
+                        <li>• Scoring Algorithm</li>
+                        <li>• CRM Integration</li>
+                    </ul>
+                    <button onclick="learnMore('ai-leads')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+
+                <!-- AI Email -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fas fa-envelope-open-text text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI Email</h3>
+                    <p class="text-sm text-gray-600 mb-4">Intelligent email marketing automation with personalized content and timing</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Content Generation</li>
+                        <li>• Send-Time Optimization</li>
+                        <li>• A/B Testing</li>
+                        <li>• Performance Analytics</li>
+                    </ul>
+                    <button onclick="learnMore('ai-email')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+
+                <!-- AI WhatsApp -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fab fa-whatsapp text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI WhatsApp</h3>
+                    <p class="text-sm text-gray-600 mb-4">Automated WhatsApp messaging for customer engagement and support</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Automated Messaging</li>
+                        <li>• Broadcast Campaigns</li>
+                        <li>• Customer Support</li>
+                        <li>• Rich Media Support</li>
+                    </ul>
+                    <button onclick="learnMore('ai-whatsapp')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+
+                <!-- AI SEO -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fas fa-search-plus text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI SEO</h3>
+                    <p class="text-sm text-gray-600 mb-4">Automated SEO optimization for better search rankings and organic traffic</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Keyword Research</li>
+                        <li>• Content Optimization</li>
+                        <li>• Technical SEO</li>
+                        <li>• Rank Tracking</li>
+                    </ul>
+                    <button onclick="learnMore('ai-seo')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+
+                <!-- AI Social Media -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fas fa-share-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI Social Media</h3>
+                    <p class="text-sm text-gray-600 mb-4">Automated social media management with content creation and scheduling</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Content Creation</li>
+                        <li>• Auto Scheduling</li>
+                        <li>• Engagement Analysis</li>
+                        <li>• Multi-Platform</li>
+                    </ul>
+                    <button onclick="learnMore('ai-social')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+
+                <!-- AI Insights -->
+                <div class="ai-product-card p-6 rounded-xl text-center">
+                    <div class="ai-icon">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gray-800">AI Insights</h3>
+                    <p class="text-sm text-gray-600 mb-4">Advanced analytics and business intelligence with predictive insights</p>
+                    <ul class="text-xs text-gray-500 space-y-1 mb-4">
+                        <li>• Predictive Analytics</li>
+                        <li>• Real-time Dashboards</li>
+                        <li>• Trend Analysis</li>
+                        <li>• Custom Reports</li>
+                    </ul>
+                    <button onclick="learnMore('ai-insights')" class="text-purple-600 hover:text-purple-800 font-semibold text-sm">
+                        Learn More →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Featured Products Banner -->
+            <div class="mt-16 gradient-bg rounded-2xl p-8 text-white text-center">
+                <h3 class="text-2xl font-bold mb-4">Get All 10 AI Products in One Package</h3>
+                <p class="text-lg mb-6 opacity-90">Save 40% when you subscribe to our complete AI automation suite</p>
+                <button onclick="window.location.href='#pricing'" class="bg-white text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition hover-scale">
+                    View Pricing Plans
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section id="industries" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Industries We Serve</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Our AI automation products are tailored for diverse business sectors
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Industry 1: Hospitality -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover-scale">
+                    <div class="w-16 h-16 mx-auto mb-4">
+                        <img src="https://cdn1.genspark.ai/user-upload-image/gpt_image_generated/2170783e-96a2-4944-95fb-d057a60f69be" alt="Hospitality" class="w-full h-full object-contain rounded-lg">
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Hospitality</h3>
+                    <p class="text-gray-600 text-center mb-4">Transform guest experiences with AI Bookings, AI Service, and AI WhatsApp for seamless operations.</p>
+                    <div class="text-center">
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Bookings</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Service</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI WhatsApp</span>
+                    </div>
+                </div>
+                
+                <!-- Industry 2: Medical Services -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover-scale">
+                    <div class="w-16 h-16 mx-auto mb-4">
+                        <img src="https://cdn1.genspark.ai/user-upload-image/gpt_image_generated/c49d0d1e-731b-467e-89b3-da3da72fd779" alt="Medical Services" class="w-full h-full object-contain rounded-lg">
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Medical Services</h3>
+                    <p class="text-gray-600 text-center mb-4">Improve patient care with AI Bookings for appointments and AI Assistant for workflow management.</p>
+                    <div class="text-center">
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Bookings</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Assistant</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Insights</span>
+                    </div>
+                </div>
+                
+                <!-- Industry 3: Real Estate -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover-scale">
+                    <div class="w-16 h-16 mx-auto mb-4">
+                        <img src="https://cdn1.genspark.ai/user-upload-image/gpt_image_generated/31ed64ef-25d1-4feb-8517-17ba26588508" alt="Real Estate" class="w-full h-full object-contain rounded-lg">
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Real Estate</h3>
+                    <p class="text-gray-600 text-center mb-4">Boost property sales with AI Leads, AI Email campaigns, and AI Research for market analysis.</p>
+                    <div class="text-center">
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Leads</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Email</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Research</span>
+                    </div>
+                </div>
+                
+                <!-- Industry 4: Wellness -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover-scale">
+                    <div class="w-16 h-16 mx-auto mb-4">
+                        <img src="https://cdn1.genspark.ai/user-upload-image/gpt_image_generated/d73e8f90-7e9d-4caf-9798-c05e171a2704" alt="Wellness" class="w-full h-full object-contain rounded-lg">
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Wellness</h3>
+                    <p class="text-gray-600 text-center mb-4">Enhance client engagement with AI Social Media, AI WhatsApp, and AI Assistant for personalized programs.</p>
+                    <div class="text-center">
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Social Media</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI WhatsApp</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Assistant</span>
+                    </div>
+                </div>
+                
+                <!-- Industry 5: Professional Services -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover-scale">
+                    <div class="w-16 h-16 mx-auto mb-4">
+                        <img src="https://cdn1.genspark.ai/user-upload-image/gpt_image_generated/6130856f-9e2b-4ee8-90c8-3b34e8416067" alt="Professional Services" class="w-full h-full object-contain rounded-lg">
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Professional Services</h3>
+                    <p class="text-gray-600 text-center mb-4">Optimize consulting operations with AI Assistant, AI Research, and AI Insights for better client outcomes.</p>
+                    <div class="text-center">
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Assistant</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Research</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Insights</span>
+                    </div>
+                </div>
+                
+                <!-- Industry 6: Home Services -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover-scale">
+                    <div class="w-16 h-16 mx-auto mb-4">
+                        <img src="https://cdn1.genspark.ai/user-upload-image/gpt_image_generated/1c91f35c-b99a-496a-ad7e-e9028f1b9484" alt="Home Services" class="w-full h-full object-contain rounded-lg">
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Home Services</h3>
+                    <p class="text-gray-600 text-center mb-4">Streamline operations with AI Bookings for scheduling, AI WhatsApp for customer communication.</p>
+                    <div class="text-center">
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI Bookings</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI WhatsApp</span>
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full m-1">AI SEO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Flexible AI Product Packages</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Choose individual AI products or get the complete automation suite
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Starter Plan -->
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-2">AI Essentials</h3>
+                    <div class="text-4xl font-bold text-purple-600 mb-4">$2,999<span class="text-lg text-gray-500">/month</span></div>
+                    <p class="text-gray-600 mb-6">Perfect for businesses starting their AI automation journey</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>Choose any 3 AI products</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>Basic analytics dashboard</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>Email support</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>Standard integrations</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>Monthly strategy session</li>
+                    </ul>
+                    <button onclick="openCheckout('starter')" class="w-full bg-purple-600 text-white py-3 rounded-lg hover:bg-purple-700 transition">
+                        Start Free Trial
+                    </button>
+                </div>
+                
+                <!-- Professional Plan -->
+                <div class="bg-purple-600 text-white p-8 rounded-lg relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-purple-600 px-4 py-1 rounded-full text-sm font-semibold">
+                        MOST POPULAR
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">AI Professional</h3>
+                    <div class="text-4xl font-bold mb-4">$7,999<span class="text-lg text-purple-200">/month</span></div>
+                    <p class="text-purple-200 mb-6">Ideal for growing companies ready to scale with AI automation</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Choose any 7 AI products</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Advanced analytics & reporting</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Priority phone & email support</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Custom integrations</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Weekly strategy sessions</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Dedicated account manager</li>
+                    </ul>
+                    <button onclick="openCheckout('professional')" class="w-full bg-white text-purple-600 py-3 rounded-lg hover:bg-gray-100 transition">
+                        Get Started
+                    </button>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-2">AI Complete Suite</h3>
+                    <div class="text-4xl font-bold text-purple-600 mb-4">$12,999<span class="text-lg text-gray-500">/month</span></div>
+                    <p class="text-gray-600 mb-6">All 10 AI products for comprehensive automation</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>All 10 AI automation products</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>Real-time analytics & insights</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>24/7 premium support</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>Full custom development</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>Daily optimization sessions</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>Dedicated AI team</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i>SLA guarantees</li>
+                    </ul>
+                    <button onclick="openCheckout('enterprise')" class="w-full bg-purple-600 text-white py-3 rounded-lg hover:bg-purple-700 transition">
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+
+            <!-- Individual Product Pricing -->
+            <div class="mt-16 text-center">
+                <h3 class="text-2xl font-bold text-gray-800 mb-8">Individual AI Products</h3>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI Bookings</div>
+                        <div class="text-purple-600 font-bold">$599/mo</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI Service</div>
+                        <div class="text-purple-600 font-bold">$499/mo</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI Assistant</div>
+                        <div class="text-purple-600 font-bold">$799/mo</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI Research</div>
+                        <div class="text-purple-600 font-bold">$699/mo</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI Leads</div>
+                        <div class="text-purple-600 font-bold">$899/mo</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI Email</div>
+                        <div class="text-purple-600 font-bold">$399/mo</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI WhatsApp</div>
+                        <div class="text-purple-600 font-bold">$349/mo</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI SEO</div>
+                        <div class="text-purple-600 font-bold">$549/mo</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI Social Media</div>
+                        <div class="text-purple-600 font-bold">$449/mo</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <div class="text-lg font-semibold text-gray-800">AI Insights</div>
+                        <div class="text-purple-600 font-bold">$999/mo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">About NRB Enterprise</h2>
+                    <h3 class="text-2xl font-semibold text-purple-600 mb-4">Leading the AI Revolution in Business Automation</h3>
+                    <p class="text-gray-600 mb-6">
+                        Based in Dubai, NRB Enterprise is at the forefront of AI automation solutions, helping businesses across the globe transform their operations with our 10 cutting-edge AI products. Our team of AI experts and automation specialists work tirelessly to deliver solutions that drive real business value.
+                    </p>
+                    <p class="text-gray-600 mb-8">
+                        Our mission is to democratize AI technology and make advanced automation accessible to businesses of all sizes through our comprehensive suite of AI products.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-purple-600 mr-3"></i>10 specialized AI automation products</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-purple-600 mr-3"></i>Customer-centric approach</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-purple-600 mr-3"></i>Transparent partnerships</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-purple-600 mr-3"></i>Continuous innovation</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-600">10</div>
+                            <div class="text-gray-600">AI Products</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-600">500+</div>
+                            <div class="text-gray-600">Success Stories</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-600">99.9%</div>
+                            <div class="text-gray-600">Client Satisfaction</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-600">24/7</div>
+                            <div class="text-gray-600">AI Support Available</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Get Started with AI Automation</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ready to transform your business with our AI products? Let's discuss which solutions are right for you.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Dubai Office</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-purple-600 mt-1 mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Address</div>
+                                <div class="text-gray-600">Business Bay, Dubai<br>United Arab Emirates</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-phone text-purple-600 mt-1 mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Phone</div>
+                                <div class="text-gray-600">+971 4 123 4567</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-purple-600 mt-1 mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Email</div>
+                                <div class="text-gray-600">info@nrb-e.com</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 bg-purple-600 text-white rounded-full flex items-center justify-center hover:bg-purple-700 transition">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-purple-600 text-white rounded-full flex items-center justify-center hover:bg-purple-700 transition">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-purple-600 text-white rounded-full flex items-center justify-center hover:bg-purple-700 transition">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <form id="contactForm" onsubmit="submitContactForm(event)">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <input type="text" placeholder="Full Name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                            <input type="email" placeholder="Email Address" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                        </div>
+                        <input type="text" placeholder="Company Name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none mb-4">
+                        <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none mb-4">
+                            <option>Select AI Products Interest</option>
+                            <option>AI Bookings (Voice Agent)</option>
+                            <option>AI Service (Chatbots)</option>
+                            <option>AI Assistant</option>
+                            <option>AI Research</option>
+                            <option>AI Leads</option>
+                            <option>AI Email</option>
+                            <option>AI WhatsApp</option>
+                            <option>AI SEO</option>
+                            <option>AI Social Media</option>
+                            <option>AI Insights</option>
+                            <option>Complete AI Suite</option>
+                        </select>
+                        <textarea rows="4" placeholder="Tell us about your business needs and which AI products interest you most..." required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none mb-4"></textarea>
+                        <button type="submit" class="w-full bg-purple-600 text-white py-3 rounded-lg hover:bg-purple-700 transition">
+                            Get Started with AI Automation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-white font-bold text-lg">N</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">NRB Enterprise</h3>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Transform your business with our 10 cutting-edge AI automation products designed for the modern enterprise.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">AI Products</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI Bookings</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI Assistant</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI Research</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI Leads</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">More AI Products</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI Email</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI WhatsApp</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI SEO</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI Social Media</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI Insights</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">© 2024 NRB Enterprise. All rights reserved. | Dubai, UAE</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Credit Card Checkout Modal -->
+    <div id="checkoutModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg max-w-md w-full p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-semibold">Secure Checkout</h3>
+                    <button onclick="closeCheckout()" class="text-gray-400 hover:text-gray-600">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div id="selectedPlan" class="bg-gray-50 p-4 rounded-lg mb-6">
+                    <!-- Plan details will be populated here -->
+                </div>
+                
+                <form id="paymentForm" onsubmit="processPayment(event)">
+                    <div class="mb-4">
+                        <label class="block text-sm font-semibold mb-2">Card Number</label>
+                        <input type="text" placeholder="1234 5678 9012 3456" maxlength="19" required 
+                               class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none"
+                               oninput="formatCardNumber(this)">
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-4">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Expiry Date</label>
+                            <input type="text" placeholder="MM/YY" maxlength="5" required 
+                                   class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none"
+                                   oninput="formatExpiryDate(this)">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">CVV</label>
+                            <input type="text" placeholder="123" maxlength="4" required 
+                                   class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="block text-sm font-semibold mb-2">Cardholder Name</label>
+                        <input type="text" placeholder="John Doe" required 
+                               class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-purple-600 text-white py-3 rounded-lg hover:bg-purple-700 transition">
+                        <i class="fas fa-lock mr-2"></i>Process Payment
+                    </button>
+                </form>
+                
+                <div class="text-center mt-4">
+                    <p class="text-sm text-gray-500">
+                        <i class="fas fa-shield-alt mr-1"></i>
+                        Your payment is secured with 256-bit SSL encryption
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Language support
+        const translations = {
+            en: { flag: '🇺🇸', name: 'English' },
+            de: { flag: '🇩🇪', name: 'Deutsch' },
+            es: { flag: '🇪🇸', name: 'Español' },
+            fr: { flag: '🇫🇷', name: 'Français' },
+            it: { flag: '🇮🇹', name: 'Italiano' },
+            pt: { flag: '🇵🇹', name: 'Português' }
+        };
+
+        function changeLanguage(lang) {
+            document.querySelector('.current-lang').textContent = translations[lang].flag + ' ' + lang.toUpperCase();
+            console.log('Language changed to:', lang);
+        }
+
+        // Contact form submission
+        function submitContactForm(event) {
+            event.preventDefault();
+            alert('Thank you for your interest in our AI products! We\'ll get back to you soon with a customized proposal.');
+        }
+
+        // Demo function
+        function openDemo() {
+            alert('Demo coming soon! Contact us to schedule a personalized demonstration of our AI products.');
+        }
+
+        // Learn more about AI products
+        function learnMore(product) {
+            const productInfo = {
+                'ai-bookings': 'AI Bookings uses advanced voice recognition to handle appointment scheduling 24/7. Perfect for healthcare, hospitality, and service businesses.',
+                'ai-service': 'AI Service provides intelligent chatbot support across all customer touchpoints with natural language understanding and smart escalation.',
+                'ai-assistant': 'AI Assistant manages your daily tasks, schedules, and workflows with intelligent prioritization and automated follow-ups.',
+                'ai-research': 'AI Research gathers and analyzes market data, competitor intelligence, and industry trends to inform your business decisions.',
+                'ai-leads': 'AI Leads identifies and qualifies potential customers using behavioral analysis and predictive scoring algorithms.',
+                'ai-email': 'AI Email creates personalized email campaigns with optimal send-time predictions and automated A/B testing.',
+                'ai-whatsapp': 'AI WhatsApp automates customer communication through WhatsApp with rich media support and broadcast capabilities.',
+                'ai-seo': 'AI SEO optimizes your website content and technical SEO for better search rankings and organic traffic growth.',
+                'ai-social': 'AI Social Media creates and schedules engaging content across multiple platforms with performance analytics.',
+                'ai-insights': 'AI Insights provides predictive analytics and business intelligence with real-time dashboards and custom reports.'
+            };
+            
+            alert(productInfo[product] || 'Learn more about this AI product by contacting our team.');
+        }
+
+        // Checkout functionality
+        function openCheckout(plan) {
+            const plans = {
+                starter: { name: 'AI Essentials', price: '$2,999/month', products: '3 AI Products' },
+                professional: { name: 'AI Professional', price: '$7,999/month', products: '7 AI Products' },
+                enterprise: { name: 'AI Complete Suite', price: '$12,999/month', products: 'All 10 AI Products' }
+            };
+            
+            document.getElementById('selectedPlan').innerHTML = `
+                <h4 class="font-semibold">${plans[plan].name}</h4>
+                <p class="text-purple-600 font-bold">${plans[plan].price}</p>
+                <p class="text-sm text-gray-600">${plans[plan].products}</p>
+            `;
+            
+            document.getElementById('checkoutModal').classList.remove('hidden');
+        }
+
+        function closeCheckout() {
+            document.getElementById('checkoutModal').classList.add('hidden');
+        }
+
+        function processPayment(event) {
+            event.preventDefault();
+            alert('Payment processed successfully! Welcome to NRB Enterprise AI automation.');
+            closeCheckout();
+        }
+
+        // Card formatting functions
+        function formatCardNumber(input) {
+            let value = input.value.replace(/\s/g, '').replace(/[^0-9]/gi, '');
+            let formattedValue = value.match(/.{1,4}/g)?.join(' ') || value;
+            input.value = formattedValue;
+        }
+
+        function formatExpiryDate(input) {
+            let value = input.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                value = value.substring(0, 2) + '/' + value.substring(2, 4);
+            }
+            input.value = value;
+        }
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Mobile menu toggle (simplified)
+        function toggleMobileMenu() {
+            console.log('Mobile menu toggle - implement as needed');
+        }
+    </script>
+</body>
+</html>
